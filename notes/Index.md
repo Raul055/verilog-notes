@@ -50,4 +50,5 @@ ___
 ___
 **Sequential Circuit Timing**
 1. [[Flip Flop Timing Parameters]]
+2. [[Metastability and Synchronizers]]
 ___
