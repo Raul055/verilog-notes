@@ -48,3 +48,6 @@ ___
 	2. [[Memory Swapper]]
 	3. [[Traffic Light Controller]]
 ___
+**Sequential Circuit Timing**
+1. [[Flip Flop Timing Parameters]]
+___
