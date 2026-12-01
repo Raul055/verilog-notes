@@ -49,6 +49,7 @@ ___
 	3. [[Traffic Light Controller]]
 ___
 **Sequential Circuit Timing**
-1. [[Flip Flop Timing Parameters]]
-2. [[Metastability and Synchronizers]]
+	1. [[Flip Flop Timing Parameters]]
+	2. [[Metastability and Synchronizers]]
+	3. [[Buttons (Revisited)]]
 ___
