@@ -52,4 +52,6 @@ ___
 	1. [[Flip Flop Timing Parameters]]
 	2. [[Metastability and Synchronizers]]
 	3. [[Buttons (Revisited)]]
+	4. [[Sequential Circuits Timing Analysis]]
+	5. [[Clock Skew]]
 ___
